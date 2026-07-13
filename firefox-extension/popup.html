@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="extension.css"><title>Fletch</title></head><body class="popup-body">
+<header class="ext-header"><img src="icons/fletch-icon.svg" alt=""><div><b>Fletch</b><span>Send a batch</span></div><button id="open-options" title="Extension settings">⚙</button></header>
+<main class="ext-main">
+<label><span>Download links <em id="count">0 links</em></span><textarea id="links" rows="8" autofocus placeholder="Paste one HTTP or HTTPS link per line"></textarea><small>Blank lines and lines beginning with # are ignored.</small></label>
+<div class="ext-grid"><label><span>Queue</span><select id="queue"><option value="">Automatic — Float Queue</option></select></label><label><span>After adding</span><select id="action"><option value="start">Enter the queue</option><option value="queue">Keep for later</option></select></label></div>
+<div id="status" class="ext-status" hidden></div>
+<button id="send" class="ext-primary">Send links to Fletch</button>
+<footer><span id="server">Checking server…</span><button id="refresh">Refresh queues</button></footer>
+</main><script src="popup.js"></script></body></html>

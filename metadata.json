@@ -1,0 +1,5 @@
+{
+  "name": "Fletch Downloader v3.3.1",
+  "description": "A themed SQLite-backed multipart download workspace with queue-owned scheduling, global link drop, Firefox integration, batch POST API, and persistent lifetime statistics.",
+  "requestFramePermissions": []
+}
