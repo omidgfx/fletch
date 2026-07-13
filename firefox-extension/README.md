@@ -8,7 +8,8 @@
 4. Choose this folder's `manifest.json`.
 5. Click the Fletch toolbar icon, or right-click any web link.
 
-Temporary extensions are removed when Firefox closes. For permanent use, package/sign the extension through Mozilla Add-ons or use a Firefox edition/policy that permits self-distributed add-ons.
+Temporary extensions are removed when Firefox closes. For permanent use, package/sign the extension through Mozilla
+Add-ons or use a Firefox edition/policy that permits self-distributed add-ons.
 
 ## Features
 

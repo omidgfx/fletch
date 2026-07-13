@@ -4,12 +4,12 @@ import path from "node:path";
 const root = process.cwd();
 const dist = path.join(root, "dist");
 for (const file of ["README.md", ".env.example", "metadata.json", "schema.sql"]) {
-  fs.copyFileSync(path.join(root, file), path.join(dist, file));
+    fs.copyFileSync(path.join(root, file), path.join(dist, file));
 }
-fs.cpSync(path.join(root, "firefox-extension"), path.join(dist, "firefox-extension"), { recursive: true });
+fs.cpSync(path.join(root, "firefox-extension"), path.join(dist, "firefox-extension"), {recursive: true});
 if (fs.existsSync(path.join(root, "releases"))) {
-  fs.rmSync(path.join(dist, "releases"), { recursive: true, force: true });
-  fs.cpSync(path.join(root, "releases"), path.join(dist, "releases"), { recursive: true });
+    fs.rmSync(path.join(dist, "releases"), {recursive: true, force: true});
+    fs.cpSync(path.join(root, "releases"), path.join(dist, "releases"), {recursive: true});
 }
 fs.writeFileSync(path.join(dist, "run.sh"), "#!/data/data/com.termux/files/usr/bin/sh\nNODE_ENV=production node server.cjs\n");
 fs.chmodSync(path.join(dist, "run.sh"), 0o755);
